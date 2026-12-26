@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this toolkit, please cite it as below."
+title: "Missense Variant Prioritization Toolkit"
+version: 0.1.0
+date-released: 2026-12-26
+license: MIT
+authors:
+  - family-names: "Saadaldin"
+    given-names: "Moaaz M."
+    orcid: "https://orcid.org/0000-0002-0491-661X"
+abstract: >-
+  A transparent consensus-scoring toolkit that prioritises missense variants
+  for follow-up from in silico evidence (SIFT, PolyPhen-2, CADD, PROVEAN,
+  MutPred2, AlphaMissense, conservation, and stability), with explicit
+  handling of missing and neutral evidence, a prioritisation funnel, and
+  publication-ready CSV, HTML, and SVG outputs. Prioritisation only; not a
+  clinical pathogenicity classification.
+keywords:
+  - bioinformatics
+  - missense variants
+  - variant prioritisation
+  - in silico prediction
