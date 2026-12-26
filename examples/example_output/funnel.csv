@@ -1,0 +1,6 @@
+stage,variants_retained,percent_of_input,excluded_at_this_stage
+Input variants,12,100.0,0
+With at least one evidence source,11,91.7,1
+With at least 3 decisive tools (sufficient evidence),10,83.3,1
+Consensus score >= 0.50 (Moderate or High tier),8,66.7,2
+High priority tier,4,33.3,4
